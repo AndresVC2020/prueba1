@@ -1,0 +1,14 @@
+*{margin: 0%; margin: auto; padding: 0%;text-decoration: none; text-align: center; 
+	color: rgba(0, 0, 0, 1); border-color: : 0, 0, 0, 1;
+	border: 1%;font-size: 100%; z-index: 1;
+     }
+header{ width: 100%; position: fixed; background: rgba(128, 253, 3, 1);}
+.logo{width: 80%; }
+section{width: 100%; padding-top: 33%; background: rgba(0, 0, 0, 1.0);}
+.principal{width: 100%;}
+.servicios{width: 95%;}
+article{width: 100%; position: static; display:block; background: rgba(128, 253, 3, 1);}
+.redes{width: 30%; display: inline-block;padding-top: 10%;}
+.sociales{width: 30%; display: inline-block; padding-bottom: 20%;}
+
+
